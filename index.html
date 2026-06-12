@@ -555,6 +555,9 @@ document.getElementById('img-origin').src = IMGS[17];
 document.getElementById('img-fam1').src = IMGS[19];
 document.getElementById('img-fam2').src = IMGS[20];
 
+// Load all lazy images immediately
+loadImages();
+
 // Polaroid lightbox
 document.querySelectorAll('.polaroid[data-img]').forEach(function(pol) {
   pol.addEventListener('click', function(e) {
